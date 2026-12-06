@@ -12,7 +12,7 @@ python wordcount.py
 apple word apple pear peach pear apple play happy
 
 输出：
-一共 7 个不同的词
+一共 6 个不同的词
 apple 出现 3 次
 pear 出现 2 次
 ...
