@@ -2,7 +2,7 @@
 #作用：输入一串词，统计每个词出现几次，去重，输出
 #step1 统计函数
 def count_words(text):
-    words=text.replace("，"," ").split()
+    words = text.replace("，", " ").replace(",", " ").split()
     freq={}
     for word in words:
         if word in freq:
