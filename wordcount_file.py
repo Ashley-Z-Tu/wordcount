@@ -18,7 +18,11 @@ def show_result(freq):
         print(word,"出现",freq[word],"次")
 
 #主程序，让工具跑起来
-with open('name.txt','r',encoding='UTF-8') as f:
-    text=f.read()
-result=count_words(text)
-show_result(result)
+try:
+    with open('name.txt','r',encoding='UTF-8') as f:
+        text=f.read()
+    result=count_words(text)
+    show_result(result)
+except FileNotFoundError:
+    print("找不到文件,检查路径对不对")
+
